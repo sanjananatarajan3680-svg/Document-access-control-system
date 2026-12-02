@@ -25,7 +25,7 @@
 ## 3. ER diagram
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'background': '#ffffff', 'mainBkg': '#ffffff', 'primaryColor': '#ffffff', 'primaryTextColor': '#333333', 'primaryBorderColor': '#999999', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'lineColor': '#333333', 'textColor': '#333333', 'edgeLabelBackground': '#ffffff'}, 'themeCSS': 'svg { background-color: #ffffff; } .relationshipLabelBox { fill: #ffffff; opacity: 1; } .relationshipLabel { fill: #333333; }'}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#ffffff', 'mainBkg': '#E6E6FA', 'primaryColor': '#E6E6FA', 'primaryTextColor': '#333333', 'primaryBorderColor': '#B4A7D6', 'secondaryColor': '#E6E6FA', 'tertiaryColor': '#ffffff', 'lineColor': '#333333', 'textColor': '#333333', 'edgeLabelBackground': '#ffffff', 'attributeBackgroundColorOdd': '#EFEBFC', 'attributeBackgroundColorEven': '#E6E6FA'}, 'themeCSS': 'svg { background-color: #ffffff; } .relationshipLabelBox { fill: #ffffff; opacity: 1; } .relationshipLabel { fill: #333333; }'}}%%
 erDiagram
     USERS ||--o{ DOCUMENTS : uploads
     USERS ||--o{ ACCESS_REQUESTS : submits
