@@ -95,10 +95,6 @@ The database contains three main collections.
 The diagram below shows the logical relationships between the MongoDB collections. ObjectId references are used to connect documents across collections.
 
 ```mermaid
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "#ffffff", "primaryColor": "#FCE4EC", "primaryTextColor": "#333333", "primaryBorderColor": "#E5A0B4", "lineColor": "#C98DA1", "secondaryColor": "#FFF1F5", "tertiaryColor": "#FFF8FA", "mainBkg": "#FCE4EC", "textColor": "#333333", "nodeBorder": "#E5A0B4"}}}%%
-erDiagram
-    USERS ||--o{ ACCESS_REQUESTS : submits
 erDiagram
     USERS ||--o{ DOCUMENTS : uploads
     USERS ||--o{ ACCESS_REQUESTS : submits
