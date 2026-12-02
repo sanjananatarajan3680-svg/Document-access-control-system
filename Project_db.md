@@ -2,25 +2,13 @@
 
 ## 1. Collection names and number of sample documents
 
-| Collection name | Sample documents |
-|---|---:|
-| `users` | 7 |
-| `documents` | 13 |
-| `access_requests` | 61 |
-| `audit_logs` | 48 |
-| `revoked_tokens` | 5 |
+![Collection names and number of sample documents](images/table1_collections.png)
 
 *The numbers above are illustrative sample record counts for the documentation, not verified counts from your live database.*
 
 ## 2. Collection names and why they exist
 
-| Collection name | Why it exists |
-|---|---|
-| `users` | Stores registered accounts, login details, password hashes and roles (`USER` or `ADMIN`). |
-| `documents` | Stores documents uploaded by admins, including title, description, file location, uploader and upload date. |
-| `access_requests` | Records users' requests to access documents and stores the admin's approval or rejection decision. |
-| `audit_logs` | Records important activities such as document uploads, request approval/rejection and failed logins. |
-| `revoked_tokens` | Stores logged-out or invalidated login tokens so they can no longer be used. |
+![Collection names and why they exist](images/table2_why_they_exist.png)
 
 ## 3. ER diagram
 
@@ -83,11 +71,4 @@ erDiagram
 
 Cardinality: `1:M` means one-to-many.
 
-| No. | Relationship | Type | Field / implementation | Meaning |
-|---:|---|---|---|---|
-| 1 | Users → Documents (uploader) | 1:M | `documents.uploadedBy` → `users._id` | One admin can upload many documents; each document has one uploader. |
-| 2 | Users → Access requests (requester) | 1:M | `access_requests.userId` → `users._id` | One user can submit many access requests; each request belongs to one user. |
-| 3 | Users → Access requests (reviewer) | 1:M | `access_requests.reviewedBy` → `users._id` | One admin can review many requests; a request may have zero or one reviewer. |
-| 4 | Documents → Access requests | 1:M | `access_requests.documentId` → `documents._id` | One document can receive many access requests; each request refers to one document. |
-| 5 | Users → Audit logs | 1:M | `audit_logs.userId` → `users._id` | One user can perform many logged activities; each log entry records one actor. |
-| 6 | Users → Revoked tokens | 1:M | `revoked_tokens.userId` → `users._id` | One user can have many revoked tokens; each revoked token belongs to one user. |
+![Essential relationships](images/table4_relationships.png)
